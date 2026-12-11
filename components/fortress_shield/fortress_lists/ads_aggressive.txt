@@ -1,0 +1,39 @@
+// Fortress Shield v2 — NETWORK HARD BLOCK: daftar ekstra yang Brave sampe
+// sekarang masih allow. Include di fortress_shield_service.cc sebagai
+// "aggressive_plus" kategori — diaktifkan saat ShieldMode::kAggressive.
+//
+# Iklan first-party / self-hosted ads (Brave biarkan lewat, kita blok)
+/adserver
+/ad-manager
+/prebid
+/gpt.js
+/show_ads.js
+/pagead/
+/ads.js
+/adx.js
+/doubleclick
+/bidder
+/prebidjs
+/amp-ad
+# Pixel & beacon
+/facebook.com/tr
+/facebook.com/en_US/fbevents.js
+/connect.facebook.net
+/px.gif
+/b.gif
+/track.gif
+/pixel
+/beacon
+/pageview
+/collect?v=1
+# Anti-adblock detector (Brave gak sentuh, Fortress blokir)
+/adblock-detector
+/blockdetect
+/adbDetect
+/detectadblock
+/fuckadblock
+/ads.js?nocache
+# Consent/cookie-wall trackers
+/onetrust
+/cookiebot
+/cmp.js

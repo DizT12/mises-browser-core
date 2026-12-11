@@ -1,0 +1,25 @@
+# Fortress element hiding seed (format uBO/Adblock cosmetic)
+! Global
+##.adsbygoogle
+##.ad-banner
+##.ad-container
+##.ad-slot
+##.ad-unit
+##.advert
+##.ad-wrapper
+##.sponsor-banner
+##.taboola
+##.OUTBRAIN
+##[id^="google_ads_iframe"]
+##[id^="div-gpt-ad"]
+##[class*="sticky-ad"]
+##[class*="interstitial-ad"]
+! Indonesia (regional)
+detik.com##.sky-ad,.billboard-ad,.ad--banner
+kompas.com##.ads__banner,.ads-banner
+kumparan.com##.ads-wrap
+tribunnews.com##.ads-horizontal,.ads-1
+liputan6.com##.banner-ad__container
+cnbcindonesia.com##.ads-box
+! Exceptions
+youtube.com#@#.ad-slot (biar gak salah blok player overlay)
