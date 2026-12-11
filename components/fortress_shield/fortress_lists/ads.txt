@@ -1,0 +1,31 @@
+# Fortress seed blocklist — ads (sufiks domain)
+# Format: satu domain suffix per baris. List lengkap (EasyList/EasyPrivacy)
+# di-fetch saat build via script/fetch_lists.sh.
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+google-analytics.com
+googletagmanager.com
+googletagservices.com
+adservice.google.com
+adnxs.com
+criteo.com
+criteo.net
+taboola.com
+outbrain.com
+pubmatic.com
+rubiconproject.com
+openx.net
+casalemedia.com
+smartadserver.com
+adsrvr.org
+3lift.com
+sharethrough.com
+media.net
+amazon-adsystem.com
+adcolony.com
+unityads.unity3d.com
+applovin.com
+chartboost.com
+inmobi.com
+mopub.com

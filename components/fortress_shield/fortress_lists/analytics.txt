@@ -1,0 +1,32 @@
+# Fortress seed — analytics & fingerprinting & session replay
+analytics: segment.io, amplitude.com, mixpanel.com, hotjar.com, fullstory.com
+fingerprint: fingerprintjs.com, fpjs.io, iovation.com,threatmetrix.com
+replay: hotjar.com, fullstory.com, mouseflow.com, smartlook.com,Inspectlet.com
+font: fonts.gstatic.com (tracking-via-font variant)
+push: onesignal.com, pushwoosh.com, airbridge.io
+badware: known phishing/ad-injection hosts
+
+# detail (satu per baris, file-name menentukan kategori)
+segment.io
+amplitude.com
+mixpanel.com
+hotjar.com
+fullstory.com
+mouseflow.com
+smartlook.com
+inspectlet.com
+logrocket.com
+clarity.ms
+statcounter.com
+quantserve.com
+scorecardresearch.com
+newrelic.com
+nr-data.net
+bugsnag.com
+onesignal.com
+pushwoosh.com
+fingerprintjs.com
+fpjs.io
+iovation.com
+threatmetrix.com
+matomo.cloud

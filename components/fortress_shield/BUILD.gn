@@ -1,0 +1,24 @@
+import("//build/config/android/rules.gni")
+
+source_set("fortress_shield") {
+  sources = [
+    "fortress_shield_service.cc",
+    "fortress_shield_service.h",
+    "fortress_rules.cc",
+    "fortress_rules.h",
+  ]
+  deps = [
+    "//base",
+    "//net",
+    "//url",
+  ]
+}
+
+copy("fortress_lists") {
+  sources = get_target_outputs_from_dir("fortress_lists/*.txt")
+  outputs = [ "$root_out_dir/fortress_lists/{{source_file_part}}" ]
+}
+
+web_resources("fortress_injection") {
+  resources = [ "fortress_injection.js" ]
+}
